@@ -1,0 +1,17 @@
+.env
+
+# Python Environment
+venv/
+__pycache__/
+
+# Datasets and Extracted Features
+data/
+
+# Block Heavy Vision Models...
+models/*.pkl
+
+# ...EXCEPT the XGBoost model
+!models/fer_xgboost_model.pkl
+
+# Spotify API Cache
+.cache
